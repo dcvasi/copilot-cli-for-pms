@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GitHub Copilot CLI Command Reference - Master all commands for PM workflow">
+    <title>Commands - PM Copilot CLI Mastery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon">🚀</span>
+                    <h1>PM Copilot CLI Mastery</h1>
+                </div>
+                <p class="tagline">Master technical decision-making with GitHub Copilot CLI</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="nav-bar">
+        <div class="container">
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="scenarios.html" class="nav-link">Scenarios</a>
+                <a href="commands.html" class="nav-link active">Commands</a>
+                <a href="templates.html" class="nav-link">Templates</a>
+                <a href="learning-path.html" class="nav-link">Learning</a>
+                <a href="resources.html" class="nav-link">Resources</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="https://github.com" class="nav-link" target="_blank">GitHub</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+        <div class="container">
+            <!-- PAGE HEADER -->
+            <section class="page-header">
+                <h2>Copilot CLI Command Reference</h2>
+                <p>Complete guide to every Copilot CLI command with real-world PM examples.</p>
+            </section>
+
+            <!-- DISCOVERY COMMANDS -->
+            <section class="command-group">
+                <h3 class="command-group-title">�� Discovery Commands - Understanding Codebases</h3>
+                
+                <div class="command-card">
+                    <div class="command-name">copilot explain</div>
+                    <div class="command-description">Get AI-powered explanations of code, features, or architecture</div>
+                    <div class="command-usage">
+                        <code>$ copilot explain 'authentication system'</code><br>
+                        <code>$ copilot explain --file src/auth.ts</code>
+                    </div>
+                    <p><strong>PM Use Case:</strong> "Explain how our user authentication works" to understand security architecture.</p>
+                </div>
+                
+                <div class="command-card">
+                    <div class="command-name">copilot search</div>
+                    <div class="command-description">Find code patterns, functions, or keywords across the codebase</div>
+                    <div class="command-usage">
+                        <code>$ copilot search 'database query' --language sql</code><br>
+                        <code>$ copilot search 'performance' --all-branches</code>
+                    </div>
+                    <p><strong>PM Use Case:</strong> "Find all places where we're accessing the user database" to understand data flow.</p>
+                </div>
+
+                <div class="command-card">
+                    <div class="command-name">copilot codebase</div>
+                    <div class="command-description">Analyze entire codebase for metrics, patterns, or statistics</div>
+                    <div class="command-usage">
+                        <code>$ copilot codebase --analyze</code><br>
+                        <code>$ copilot codebase 'test' --type coverage</code>
+                    </div>
+                    <p><strong>PM Use Case:</strong> "Analyze test coverage across the codebase" to assess engineering health.</p>
+                </div>
+            </section>
+
+            <!-- ANALYSIS COMMANDS -->
+            <section class="command-group">
+                <h3 class="command-group-title">🔍 Analysis Commands - Deep Dives & Investigations</h3>
+                
+                <div class="command-card">
+                    <div class="command-name">copilot analyze</div>
+                    <div class="command-description">Perform deep analysis on code quality, performance, or architecture</div>
+                    <div class="command-usage">
+                        <code>$ copilot analyze --performance</code><br>
+                        <code>$ copilot analyze 'memory usage' --context mobile</code>
+                    </div>
+                    <p><strong>PM Use Case:</strong> "Analyze performance bottlenecks in the mobile app" to identify optimization opportunities.</p>
+                </div>
+
+                <div class="command-card">
+                    <div class="command-name">copilot diff</div>
+                    <div class="command-description">Understand changes between branches or commits</div>
+                    <div class="command-usage">
+                        <code>$ copilot diff main staging</code><br>
+                        <code>$ copilot diff commit1 commit2 --explain</code>
+                    </div>
+                    <p><strong>PM Use Case:</strong> "What changed between last release and staging?" to review upcoming features.</p>
+                </div>
+
+                <div class="command-card">
+                    <div class="command-name">copilot estimate</div>
+                    <div class="command-description">Get effort estimates for features or refactoring</div>
+                    <div class="command-usage">
+                        <code>$ copilot estimate 'add dark mode'</code><br>
+                        <code>$ copilot estimate 'refactor database layer'</code>
+                    </div>
+                    <p><strong>PM Use Case:</strong> "How much effort would it take to implement feature X?" for roadmap planning.</p>
+                </div>
+            </section>
+
+            <!-- DECISION COMMANDS -->
+            <section class="command-group">
+                <h3 class="command-group-title">⚖️ Decision Commands - Making Technical Choices</h3>
+                
+                <div class="command-card">
+                    <div class="command-name">copilot compare</div>
+                    <div class="command-description">Compare different technical approaches or implementations</div>
+                    <div class="command-usage">
+                        <code>$ copilot compare 'REST vs GraphQL'</code><br>
+                        <code>$ copilot compare implementation1 implementation2</code>
+                    </div>
+                    <p><strong>PM Use Case:</strong> "Should we use GraphQL or REST for our new API?" to evaluate architecture options.</p>
+                </div>
+
+                <div class="command-card">
+                    <div class="command-name">copilot recommend</div>
+                    <div class="command-description">Get recommendations for architecture, patterns, or approaches</div>
+                    <div class="command-usage">
+                        <code>$ copilot recommend 'caching strategy' --context 'mobile app'</code><br>
+                        <code>$ copilot recommend --for-pattern 'database'</code>
+                    </div>
+                    <p><strong>PM Use Case:</strong> "What's the best approach for handling offline sync?" to drive architecture decisions.</p>
+                </div>
+
+                <div class="command-card">
+                    <div class="command-name">copilot audit</div>
+                    <div class="command-description">Comprehensive audit for security, performance, or best practices</div>
+                    <div class="command-usage">
+                        <code>$ copilot audit --security</code><br>
+                        <code>$ copilot audit 'GDPR compliance'</code>
+                    </div>
+                    <p><strong>PM Use Case:</strong> "Audit our codebase for security vulnerabilities" for compliance and risk assessment.</p>
+                </div>
+            </section>
+
+            <!-- COMMUNICATION COMMANDS -->
+            <section class="command-group">
+                <h3 class="command-group-title">📢 Communication Commands - Explaining to Others</h3>
+                
+                <div class="command-card">
+                    <div class="command-name">copilot document</div>
+                    <div class="command-description">Generate documentation from code</div>
+                    <div class="command-usage">
+                        <code>$ copilot document --generate readme</code><br>
+                        <code>$ copilot document 'API endpoints' --format markdown</code>
+                    </div>
+                    <p><strong>PM Use Case:</strong> "Generate API documentation for stakeholders" to communicate technical capabilities.</p>
+                </div>
+
+                <div class="command-card">
+                    <div class="command-name">copilot summarize</div>
+                    <div class="command-description">Create executive summaries of technical work</div>
+                    <div class="command-usage">
+                        <code>$ copilot summarize --commits last-week</code><br>
+                        <code>$ copilot summarize 'technical debt'</code>
+                    </div>
+                    <p><strong>PM Use Case:</strong> "Summarize engineering progress for the exec team" for stakeholder updates.</p>
+                </div>
+
+                <div class="command-card">
+                    <div class="command-name">copilot explain --for-audience</div>
+                    <div class="command-description">Explain technical concepts at different levels</div>
+                    <div class="command-usage">
+                        <code>$ copilot explain 'microservices' --for-audience executives</code><br>
+                        <code>$ copilot explain --for-audience non-technical</code>
+                    </div>
+                    <p><strong>PM Use Case:</strong> "Explain this architecture decision to our CEO" for executive communication.</p>
+                </div>
+            </section>
+
+            <!-- ADVANCED COMMANDS -->
+            <section class="command-group">
+                <h3 class="command-group-title">🚀 Advanced Commands - Power User Features</h3>
+                
+                <div class="command-card">
+                    <div class="command-name">copilot custom-query</div>
+                    <div class="command-description">Create custom queries for specialized analysis</div>
+                    <div class="command-usage">
+                        <code>$ copilot custom-query 'find all payment processing'</code>
+                    </div>
+                    <p><strong>PM Use Case:</strong> Create targeted searches for specific business concerns (compliance, payment, etc.)</p>
+                </div>
+
+                <div class="command-card">
+                    <div class="command-name">copilot context --set</div>
+                    <div class="command-description">Provide context for more accurate analysis</div>
+                    <div class="command-usage">
+                        <code>$ copilot context --set industry healthcare</code><br>
+                        <code>$ copilot context --add focus performance optimization</code>
+                    </div>
+                    <p><strong>PM Use Case:</strong> "Set context to healthcare industry" for compliance-specific analysis.</p>
+                </div>
+
+                <div class="command-card">
+                    <div class="command-name">copilot export</div>
+                    <div class="command-description">Export analysis results for reports and presentations</div>
+                    <div class="command-usage">
+                        <code>$ copilot export --format pdf --file report.pdf</code><br>
+                        <code>$ copilot export --format json --context audit</code>
+                    </div>
+                    <p><strong>PM Use Case:</strong> "Export security audit as PDF" for documentation and compliance records.</p>
+                </div>
+            </section>
+
+            <!-- FLAGS & OPTIONS -->
+            <section class="command-group">
+                <h3 class="command-group-title">⚙️ Common Flags & Options</h3>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; margin-top: 1.5rem;">
+                    <div class="command-card">
+                        <strong>--language</strong>
+                        <p>Filter by programming language (javascript, python, go, rust, etc.)</p>
+                    </div>
+                    <div class="command-card">
+                        <strong>--context</strong>
+                        <p>Provide additional context for more accurate results (mobile, backend, security, etc.)</p>
+                    </div>
+                    <div class="command-card">
+                        <strong>--all-branches</strong>
+                        <p>Search/analyze across all branches, not just current branch</p>
+                    </div>
+                    <div class="command-card">
+                        <strong>--format</strong>
+                        <p>Output format (json, markdown, pdf, html, csv)</p>
+                    </div>
+                    <div class="command-card">
+                        <strong>--depth</strong>
+                        <p>Analysis depth (shallow, normal, deep)</p>
+                    </div>
+                    <div class="command-card">
+                        <strong>--compare-with</strong>
+                        <p>Compare against best practices, benchmarks, or other codebases</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- QUICK COMMAND MATRIX -->
+            <section class="command-group" style="margin-top: 3rem;">
+                <h3 class="command-group-title">🎯 Quick Command Matrix - Choose Based on Your Need</h3>
+                
+                <table style="width: 100%; border-collapse: collapse; margin-top: 1.5rem; background-color: var(--dark-bg-alt); border: 1px solid var(--dark-border);">
+                    <thead>
+                        <tr style="border-bottom: 2px solid var(--dark-border);">
+                            <th style="padding: 1rem; text-align: left; color: var(--primary);">I Need To...</th>
+                            <th style="padding: 1rem; text-align: left; color: var(--primary);">Command</th>
+                            <th style="padding: 1rem; text-align: left; color: var(--primary);">Example</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid var(--dark-border);">
+                            <td style="padding: 1rem;">Understand a feature</td>
+                            <td style="padding: 1rem;"><code>explain</code></td>
+                            <td style="padding: 1rem;"><code>copilot explain 'payment flow'</code></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--dark-border);">
+                            <td style="padding: 1rem;">Find related code</td>
+                            <td style="padding: 1rem;"><code>search</code></td>
+                            <td style="padding: 1rem;"><code>copilot search 'database'</code></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--dark-border);">
+                            <td style="padding: 1rem;">Assess code health</td>
+                            <td style="padding: 1rem;"><code>codebase --analyze</code></td>
+                            <td style="padding: 1rem;"><code>copilot codebase --analyze</code></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--dark-border);">
+                            <td style="padding: 1rem;">Estimate effort</td>
+                            <td style="padding: 1rem;"><code>estimate</code></td>
+                            <td style="padding: 1rem;"><code>copilot estimate 'dark mode'</code></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--dark-border);">
+                            <td style="padding: 1rem;">Compare approaches</td>
+                            <td style="padding: 1rem;"><code>compare</code></td>
+                            <td style="padding: 1rem;"><code>copilot compare 'REST vs GraphQL'</code></td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 1rem;">Check security</td>
+                            <td style="padding: 1rem;"><code>audit --security</code></td>
+                            <td style="padding: 1rem;"><code>copilot audit --security</code></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="scenarios.html">12 Scenarios</a></li>
+                        <li><a href="commands.html">Commands</a></li>
+                        <li><a href="templates.html">Templates</a></li>
+                        <li><a href="learning-path.html">Learning Path</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="resources.html">Benchmarks</a></li>
+                        <li><a href="resources.html">Quick Start</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="https://docs.github.com/copilot" target="_blank">Official Docs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="https://github.com" target="_blank">GitHub</a></li>
+                        <li><a href="https://docs.github.com/copilot/concepts/agents/about-copilot-cli" target="_blank">Copilot CLI</a></li>
+                        <li><a href="https://github.com/github/copilot-cli" target="_blank">GitHub Repository</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 PM Copilot CLI Mastery. Licensed under MIT.</p>
+                <p><a href="https://github.com">Made with ❤️ for Product Managers</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Copy-paste templates for common Copilot CLI queries">
+    <title>Templates - PM Copilot CLI Mastery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon">🚀</span>
+                    <h1>PM Copilot CLI Mastery</h1>
+                </div>
+                <p class="tagline">Master technical decision-making with GitHub Copilot CLI</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="nav-bar">
+        <div class="container">
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="scenarios.html" class="nav-link">Scenarios</a>
+                <a href="commands.html" class="nav-link">Commands</a>
+                <a href="templates.html" class="nav-link active">Templates</a>
+                <a href="learning-path.html" class="nav-link">Learning</a>
+                <a href="resources.html" class="nav-link">Resources</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="https://github.com" class="nav-link" target="_blank">GitHub</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+        <div class="container">
+            <!-- PAGE HEADER -->
+            <section class="page-header">
+                <h2>Query Templates & Formulas</h2>
+                <p>Copy-paste templates for the most common PM questions. Customize as needed.</p>
+            </section>
+
+            <!-- UNDERSTANDING CATEGORY -->
+            <section class="command-group">
+                <h3 class="command-group-title">📚 Understanding Codebases - Copy-Paste Templates</h3>
+                
+                <div class="command-card">
+                    <div class="command-name">Template: Explain a System</div>
+                    <div class="command-usage">
+                        <code>$ copilot explain '[FEATURE/SYSTEM NAME]' --context '[RELEVANT CONTEXT]'</code>
+                    </div>
+                    <p><strong>Example:</strong> <code>$ copilot explain 'user authentication' --context 'mobile app security'</code></p>
+                </div>
+
+                <div class="command-card">
+                    <div class="command-name">Template: Find Related Code</div>
+                    <div class="command-usage">
+                        <code>$ copilot search '[KEYWORD]' --language [LANGUAGE] --context '[CONTEXT]'</code>
+                    </div>
+                    <p><strong>Example:</strong> <code>$ copilot search 'database query' --language python --context 'performance critical'</code></p>
+                </div>
+
+                <div class="command-card">
+                    <div class="command-name">Template: Understand Architecture</div>
+                    <div class="command-usage">
+                        <code>$ copilot codebase --analyze --focus 'architecture' --context '[BUSINESS AREA]'</code>
+                    </div>
+                    <p><strong>Example:</strong> <code>$ copilot codebase --analyze --focus 'architecture' --context 'payment processing'</code></p>
+                </div>
+            </section>
+
+            <!-- ANALYSIS CATEGORY -->
+            <section class="command-group">
+                <h3 class="command-group-title">🔍 Analysis & Assessment - Copy-Paste Templates</h3>
+                
+                <div class="command-card">
+                    <div class="command-name">Template: Performance Analysis</div>
+                    <div class="command-usage">
+                        <code>$ copilot analyze --performance --context '[COMPONENT]' --metric '[METRIC]'</code>
+                    </div>
+                    <p><strong>Example:</strong> <code>$ copilot analyze --performance --context 'mobile app' --metric 'battery drain'</code></p>
+                </div>
+
+                <div class="command-card">
+                    <div class="command-name">Template: Security Audit</div>
+                    <div class="command-usage">
+                        <code>$ copilot audit --security --focus '[AREA]' --compliance '[STANDARD]'</code>
+                    </div>
+                    <p><strong>Example:</strong> <code>$ copilot audit --security --focus 'data handling' --compliance 'GDPR'</code></p>
+                </div>
+
+                <div class="command-card">
+                    <div class="command-name">Template: Code Quality Assessment</div>
+                    <div class="command-usage">
+                        <code>$ copilot codebase 'quality' --metric 'test coverage' --target '[COMPONENT]'</code>
+                    </div>
+                    <p><strong>Example:</strong> <code>$ copilot codebase 'quality' --metric 'test coverage' --target 'authentication'</code></p>
+                </div>
+            </section>
+
+            <!-- DECISION-MAKING CATEGORY -->
+            <section class="command-group">
+                <h3 class="command-group-title">⚖️ Decision-Making - Copy-Paste Templates</h3>
+                
+                <div class="command-card">
+                    <div class="command-name">Template: Effort Estimation</div>
+                    <div class="command-usage">
+                        <code>$ copilot estimate '[FEATURE NAME]' --context '[CONTEXT]' --compare-with existing</code>
+                    </div>
+                    <p><strong>Example:</strong> <code>$ copilot estimate 'dark mode support' --context 'mobile app' --compare-with existing</code></p>
+                </div>
+
+                <div class="command-card">
+                    <div class="command-name">Template: Architecture Comparison</div>
+                    <div class="command-usage">
+                        <code>$ copilot compare '[OPTION1] vs [OPTION2]' --context '[CONTEXT]' --analyze 'tradeoffs'</code>
+                    </div>
+                    <p><strong>Example:</strong> <code>$ copilot compare 'REST vs GraphQL' --context 'mobile API' --analyze 'tradeoffs'</code></p>
+                </div>
+
+                <div class="command-card">
+                    <div class="command-name">Template: Technical Debt Assessment</div>
+                    <div class="command-usage">
+                        <code>$ copilot analyze 'technical debt' --severity --priority --refactor-effort</code>
+                    </div>
+                    <p><strong>Example:</strong> <code>$ copilot analyze 'technical debt' --severity --priority --refactor-effort</code></p>
+                </div>
+            </section>
+
+            <!-- DEEP DIVE FORMULA -->
+            <section class="command-group">
+                <h3 class="command-group-title">🎯 5-Step Deep Dive Formula</h3>
+                <p style="margin-bottom: 1.5rem;">Use this sequence for thorough investigation of any technical topic:</p>
+                
+                <div style="display: grid; gap: 1rem;">
+                    <div class="command-card">
+                        <strong>Step 1: Understand the System</strong>
+                        <div class="command-usage" style="margin-top: 0.5rem;">
+                            <code>$ copilot explain '[SYSTEM]'</code>
+                        </div>
+                        <p style="margin-top: 0.5rem; font-size: 0.9rem;">Get high-level overview of how it works</p>
+                    </div>
+
+                    <div class="command-card">
+                        <strong>Step 2: Find the Relevant Code</strong>
+                        <div class="command-usage" style="margin-top: 0.5rem;">
+                            <code>$ copilot search '[KEYWORD]' --language [LANGUAGE]</code>
+                        </div>
+                        <p style="margin-top: 0.5rem; font-size: 0.9rem;">Locate where the system is implemented</p>
+                    </div>
+
+                    <div class="command-card">
+                        <strong>Step 3: Analyze Current Implementation</strong>
+                        <div class="command-usage" style="margin-top: 0.5rem;">
+                            <code>$ copilot analyze --context '[SYSTEM]' --metric '[METRIC]'</code>
+                        </div>
+                        <p style="margin-top: 0.5rem; font-size: 0.9rem;">Assess performance, quality, or security</p>
+                    </div>
+
+                    <div class="command-card">
+                        <strong>Step 4: Understand Tradeoffs & Alternatives</strong>
+                        <div class="command-usage" style="margin-top: 0.5rem;">
+                            <code>$ copilot compare '[APPROACH1] vs [APPROACH2]' --analyze 'tradeoffs'</code>
+                        </div>
+                        <p style="margin-top: 0.5rem; font-size: 0.9rem;">See different ways to solve the problem</p>
+                    </div>
+
+                    <div class="command-card">
+                        <strong>Step 5: Get Actionable Recommendations</strong>
+                        <div class="command-usage" style="margin-top: 0.5rem;">
+                            <code>$ copilot estimate '[RECOMMENDED APPROACH]' --effort-breakdown</code>
+                        </div>
+                        <p style="margin-top: 0.5rem; font-size: 0.9rem;">Understand effort and impact of your decision</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- QUICK QUESTIONS -->
+            <section class="command-group">
+                <h3 class="command-group-title">❓ Top 10 Quick Questions & Templates</h3>
+                
+                <table style="width: 100%; border-collapse: collapse; margin-top: 1.5rem; background-color: var(--dark-bg-alt); border: 1px solid var(--dark-border);">
+                    <thead>
+                        <tr style="border-bottom: 2px solid var(--dark-border);">
+                            <th style="padding: 1rem; text-align: left; color: var(--primary);">Question</th>
+                            <th style="padding: 1rem; text-align: left; color: var(--primary);">Template</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid var(--dark-border);">
+                            <td style="padding: 1rem;">How does X work?</td>
+                            <td style="padding: 1rem;"><code>copilot explain 'X'</code></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--dark-border);">
+                            <td style="padding: 1rem;">Where is X used?</td>
+                            <td style="padding: 1rem;"><code>copilot search 'X'</code></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--dark-border);">
+                            <td style="padding: 1rem;">How long would X take?</td>
+                            <td style="padding: 1rem;"><code>copilot estimate 'X'</code></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--dark-border);">
+                            <td style="padding: 1rem;">Is there a security issue in X?</td>
+                            <td style="padding: 1rem;"><code>copilot audit --security --focus 'X'</code></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--dark-border);">
+                            <td style="padding: 1rem;">What's slowing down X?</td>
+                            <td style="padding: 1rem;"><code>copilot analyze --performance --context 'X'</code></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--dark-border);">
+                            <td style="padding: 1rem;">Should we use X or Y?</td>
+                            <td style="padding: 1rem;"><code>copilot compare 'X vs Y'</code></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--dark-border);">
+                            <td style="padding: 1rem;">What's the test coverage of X?</td>
+                            <td style="padding: 1rem;"><code>copilot codebase 'X' --metric 'test coverage'</code></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--dark-border);">
+                            <td style="padding: 1rem;">How does our X compare to competitors?</td>
+                            <td style="padding: 1rem;"><code>copilot compare 'our X' --compare-with 'competitor'</code></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--dark-border);">
+                            <td style="padding: 1rem;">What needs to be refactored in X?</td>
+                            <td style="padding: 1rem;"><code>copilot analyze 'X' --technical-debt</code></td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 1rem;">Is X compliant with GDPR/compliance?</td>
+                            <td style="padding: 1rem;"><code>copilot audit 'X' --compliance 'GDPR'</code></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="scenarios.html">12 Scenarios</a></li>
+                        <li><a href="commands.html">Commands</a></li>
+                        <li><a href="templates.html">Templates</a></li>
+                        <li><a href="learning-path.html">Learning Path</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="resources.html">Benchmarks</a></li>
+                        <li><a href="resources.html">Quick Start</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="https://docs.github.com/copilot" target="_blank">Official Docs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="https://github.com" target="_blank">GitHub</a></li>
+                        <li><a href="https://docs.github.com/copilot/concepts/agents/about-copilot-cli" target="_blank">Copilot CLI</a></li>
+                        <li><a href="https://github.com/github/copilot-cli" target="_blank">GitHub Repository</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 PM Copilot CLI Mastery. Licensed under MIT.</p>
+                <p><a href="https://github.com">Made with ❤️ for Product Managers</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

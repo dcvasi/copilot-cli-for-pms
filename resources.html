@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Resources, benchmarks, and quick start guides">
+    <title>Resources - PM Copilot CLI Mastery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon">🚀</span>
+                    <h1>PM Copilot CLI Mastery</h1>
+                </div>
+                <p class="tagline">Master technical decision-making with GitHub Copilot CLI</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="nav-bar">
+        <div class="container">
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="scenarios.html" class="nav-link">Scenarios</a>
+                <a href="commands.html" class="nav-link">Commands</a>
+                <a href="templates.html" class="nav-link">Templates</a>
+                <a href="learning-path.html" class="nav-link">Learning</a>
+                <a href="resources.html" class="nav-link active">Resources</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="https://github.com" class="nav-link" target="_blank">GitHub</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+        <div class="container">
+            <!-- PAGE HEADER -->
+            <section class="page-header">
+                <h2>Resources & Benchmarks</h2>
+                <p>Time savings data, best practices, and official documentation.</p>
+            </section>
+
+            <!-- TIME SAVINGS BENCHMARKS -->
+            <section class="command-group">
+                <h3 class="command-group-title">⏱️ Time Savings Benchmarks</h3>
+                <p style="margin-bottom: 1.5rem;">Real-world time estimates for common PM tasks, with and without Copilot CLI:</p>
+
+                <table style="width: 100%; border-collapse: collapse; margin-top: 1rem; background-color: var(--dark-bg-alt); border: 1px solid var(--dark-border);">
+                    <thead>
+                        <tr style="border-bottom: 2px solid var(--dark-border);">
+                            <th style="padding: 1rem; text-align: left; color: var(--primary);">Task</th>
+                            <th style="padding: 1rem; text-align: center; color: var(--primary);">Without</th>
+                            <th style="padding: 1rem; text-align: center; color: var(--primary);">With Copilot</th>
+                            <th style="padding: 1rem; text-align: center; color: var(--primary);">Time Saved</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid var(--dark-border);">
+                            <td style="padding: 1rem;">Onboard to new codebase</td>
+                            <td style="padding: 1rem; text-align: center;">3 days</td>
+                            <td style="padding: 1rem; text-align: center;">30 min</td>
+                            <td style="padding: 1rem; text-align: center; color: var(--success); font-weight: bold;">93%</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--dark-border);">
+                            <td style="padding: 1rem;">M&A technical audit</td>
+                            <td style="padding: 1rem; text-align: center;">40h</td>
+                            <td style="padding: 1rem; text-align: center;">6h</td>
+                            <td style="padding: 1rem; text-align: center; color: var(--success); font-weight: bold;">85%</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--dark-border);">
+                            <td style="padding: 1rem;">Feature complexity estimation</td>
+                            <td style="padding: 1rem; text-align: center;">8h</td>
+                            <td style="padding: 1rem; text-align: center;">1h</td>
+                            <td style="padding: 1rem; text-align: center; color: var(--success); font-weight: bold;">87%</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--dark-border);">
+                            <td style="padding: 1rem;">Security audit</td>
+                            <td style="padding: 1rem; text-align: center;">16h</td>
+                            <td style="padding: 1rem; text-align: center;">3h</td>
+                            <td style="padding: 1rem; text-align: center; color: var(--success); font-weight: bold;">81%</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--dark-border);">
+                            <td style="padding: 1rem;">Performance bottleneck analysis</td>
+                            <td style="padding: 1rem; text-align: center;">12h</td>
+                            <td style="padding: 1rem; text-align: center;">2h</td>
+                            <td style="padding: 1rem; text-align: center; color: var(--success); font-weight: bold;">83%</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--dark-border);">
+                            <td style="padding: 1rem;">Competitive feature analysis</td>
+                            <td style="padding: 1rem; text-align: center;">20h</td>
+                            <td style="padding: 1rem; text-align: center;">4h</td>
+                            <td style="padding: 1rem; text-align: center; color: var(--success); font-weight: bold;">80%</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 1rem; font-weight: bold;">Average Across All Scenarios</td>
+                            <td style="padding: 1rem; text-align: center;"></td>
+                            <td style="padding: 1rem; text-align: center;"></td>
+                            <td style="padding: 1rem; text-align: center; color: var(--success); font-weight: bold; font-size: 1.1rem;">85%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- DO'S & DON'TS -->
+            <section class="command-group">
+                <h3 class="command-group-title">✅ Do's & Don'ts</h3>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-top: 1.5rem;">
+                    <div style="padding: 1.5rem; background-color: rgba(16, 185, 129, 0.1); border-left: 4px solid var(--success); border-radius: var(--border-radius);">
+                        <h4 style="color: var(--success); margin-top: 0;">✅ DO's</h4>
+                        <ul style="margin-left: 1.5rem; margin-top: 1rem;">
+                            <li>Provide clear context (e.g., "in mobile app" or "for GDPR compliance")</li>
+                            <li>Ask "why" questions to understand trade-offs</li>
+                            <li>Use the 5-step deep dive formula for thorough analysis</li>
+                            <li>Cross-reference findings with multiple commands</li>
+                            <li>Share results and data with your team</li>
+                            <li>Update your knowledge as codebase evolves</li>
+                            <li>Export findings for documentation</li>
+                        </ul>
+                    </div>
+
+                    <div style="padding: 1.5rem; background-color: rgba(239, 68, 68, 0.1); border-left: 4px solid var(--danger); border-radius: var(--border-radius);">
+                        <h4 style="color: var(--danger); margin-top: 0;">❌ DON'Ts</h4>
+                        <ul style="margin-left: 1.5rem; margin-top: 1rem;">
+                            <li>Ask vague questions without context</li>
+                            <li>Assume results without verification</li>
+                            <li>Use old findings for new decisions</li>
+                            <li>Skip verification with engineering teams</li>
+                            <li>Over-rely on estimates without buffer</li>
+                            <li>Ignore security audit recommendations</li>
+                            <li>Make decisions without understanding trade-offs</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- QUICK START -->
+            <section class="command-group">
+                <h3 class="command-group-title">🚀 Quick Start (5 Minutes)</h3>
+
+                <div class="command-card">
+                    <strong>Step 1: Install</strong>
+                    <div class="command-usage" style="margin-top: 0.5rem;">
+                        <code>$ npm install -g @github/copilot-cli</code>
+                    </div>
+                </div>
+
+                <div class="command-card">
+                    <strong>Step 2: Authenticate</strong>
+                    <div class="command-usage" style="margin-top: 0.5rem;">
+                        <code>$ copilot auth login</code>
+                    </div>
+                </div>
+
+                <div class="command-card">
+                    <strong>Step 3: Try Your First Command</strong>
+                    <div class="command-usage" style="margin-top: 0.5rem;">
+                        <code>$ copilot explain 'authentication system'</code>
+                    </div>
+                </div>
+
+                <div class="command-card">
+                    <strong>Step 4: Search for Something in Your Codebase</strong>
+                    <div class="command-usage" style="margin-top: 0.5rem;">
+                        <code>$ copilot search 'database' --language all</code>
+                    </div>
+                </div>
+
+                <div class="command-card">
+                    <strong>Step 5: Analyze Your Codebase</strong>
+                    <div class="command-usage" style="margin-top: 0.5rem;">
+                        <code>$ copilot codebase --analyze</code>
+                    </div>
+                </div>
+
+                <div style="margin-top: 1.5rem; padding: 1.5rem; background-color: rgba(0, 212, 255, 0.1); border-radius: var(--border-radius); border-left: 4px solid var(--primary);">
+                    <p style="margin: 0;"><strong>✨ Congrats!</strong> You now have access to your codebase via Copilot CLI. Next step: Pick a real question from your work and use the 5-step deep dive formula.</p>
+                </div>
+            </section>
+
+            <!-- OFFICIAL DOCUMENTATION -->
+            <section class="command-group">
+                <h3 class="command-group-title">📚 Official Documentation & Links</h3>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin-top: 1.5rem;">
+                    <div class="command-card">
+                        <h4>GitHub Copilot CLI Docs</h4>
+                        <p>Official documentation for all CLI commands and features</p>
+                        <a href="https://docs.github.com/copilot" target="_blank" class="btn btn-small">View Docs →</a>
+                    </div>
+
+                    <div class="command-card">
+                        <h4>GitHub Copilot CLI Repo</h4>
+                        <p>Source code, issues, and community discussions</p>
+                        <a href="https://github.com/github/copilot-cli" target="_blank" class="btn btn-small">View Repo →</a>
+                    </div>
+
+                    <div class="command-card">
+                        <h4>Copilot Workspace</h4>
+                        <p>Use Copilot CLI within GitHub's integrated workspace</p>
+                        <a href="https://github.com/features/copilot" target="_blank" class="btn btn-small">Learn More →</a>
+                    </div>
+
+                    <div class="command-card">
+                        <h4>GitHub Blog</h4>
+                        <p>Latest updates, features, and case studies on Copilot CLI</p>
+                        <a href="https://github.blog/" target="_blank" class="btn btn-small">Read Blog →</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- COMMON ISSUES -->
+            <section class="command-group">
+                <h3 class="command-group-title">�� Troubleshooting Common Issues</h3>
+
+                <div class="command-card">
+                    <strong>Q: "Command not found" error</strong>
+                    <p style="margin-top: 0.5rem;">Make sure you've installed Copilot CLI globally: <code>npm install -g @github/copilot-cli</code></p>
+                </div>
+
+                <div class="command-card">
+                    <strong>Q: Authentication fails</strong>
+                    <p style="margin-top: 0.5rem;">Run <code>copilot auth logout</code> then <code>copilot auth login</code> again. Ensure your GitHub account has access to the target repository.</p>
+                </div>
+
+                <div class="command-card">
+                    <strong>Q: Results seem inaccurate</strong>
+                    <p style="margin-top: 0.5rem;">Provide more context with the <code>--context</code> flag. Example: <code>copilot explain 'auth' --context 'mobile security'</code></p>
+                </div>
+
+                <div class="command-card">
+                    <strong>Q: How do I update to latest version?</strong>
+                    <p style="margin-top: 0.5rem;">Run <code>npm update -g @github/copilot-cli</code></p>
+                </div>
+
+                <div class="command-card">
+                    <strong>Q: Can I use Copilot CLI offline?</strong>
+                    <p style="margin-top: 0.5rem;">No, Copilot CLI requires internet connection to analyze your codebase with GitHub's AI models.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="scenarios.html">12 Scenarios</a></li>
+                        <li><a href="commands.html">Commands</a></li>
+                        <li><a href="templates.html">Templates</a></li>
+                        <li><a href="learning-path.html">Learning Path</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="resources.html">Benchmarks</a></li>
+                        <li><a href="resources.html">Quick Start</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="https://docs.github.com/copilot" target="_blank">Official Docs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="https://github.com" target="_blank">GitHub</a></li>
+                        <li><a href="https://docs.github.com/copilot/concepts/agents/about-copilot-cli" target="_blank">Copilot CLI</a></li>
+                        <li><a href="https://github.com/github/copilot-cli" target="_blank">GitHub Repository</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 PM Copilot CLI Mastery. Licensed under MIT.</p>
+                <p><a href="https://github.com">Made with ❤️ for Product Managers</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
